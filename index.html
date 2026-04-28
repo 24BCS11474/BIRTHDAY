@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Ammu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="heart-background"></div>
+
+  <main class="app-shell">
+    <section class="page page-landing active" id="page-1">
+      <div class="hero-copy">
+        <h1>HAPPY BIRTHDAY <span>AMMU ❤️</span></h1>
+        <p>May Radha rani give you lots of happiness and shimmer with love, laughter, and dreamy moments.</p>
+        <button class="glow-button" id="startBtn">Click for Surprise 🎁</button>
+      </div>
+      <div class="landing-visual">
+        <div class="sparkle sparkle-1"></div>
+        <div class="sparkle sparkle-2"></div>
+        <div class="sparkle sparkle-3"></div>
+      </div>
+    </section>
+
+    <section class="page page-memories" id="page-2">
+      <div class="memory-shell">
+        <h2>Happy Birthday My Love</h2>
+        <div class="memory-card">
+          <div class="photo-frame">
+            <img src="photo.jpg" alt="Our Memory" />
+          </div>
+          <div class="memory-text">
+            <p>Happy Birthday My Love ❤️<br>
+            You make my life beautiful and complete.<br>
+            I was so happy when you came into my life or abhi abhi ho in my heart.</p>
+          </div>
+        </div>
+      </div>
+      <div class="music-panel">
+        <button id="audioToggle" class="audio-control audio-button">Play Music ♪</button>
+        <audio id="bgAudio" loop src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_723576fd27.mp3?filename=soft-love-112149.mp3"></audio>
+      </div>
+      <button class="nav-button" id="nextBtn">Next ➡️</button>
+    </section>
+
+    <section class="page page-cake" id="page-3">
+      <div class="balloons">
+        <div class="balloon balloon-1"></div>
+        <div class="balloon balloon-2"></div>
+        <div class="balloon balloon-3"></div>
+        <div class="balloon balloon-4"></div>
+      </div>
+      <div class="cake-stage">
+        <div class="cake-card" id="cakeCard">
+          <div class="cake-base">
+            <div class="cake-layer cake-layer-1"><div class="icing"></div></div>
+            <div class="cake-layer cake-layer-2"><div class="icing"></div></div>
+            <div class="cake-layer cake-layer-3"><div class="icing"></div></div>
+            <div class="cake-top">
+              <div class="candle"><div class="flame"></div></div>
+              <div class="candle"><div class="flame"></div></div>
+              <div class="candle"><div class="flame"></div></div>
+            </div>
+          </div>
+          <div class="cake-message">Tap the cake to celebrate and cut your special day.</div>
+        </div>
+      </div>
+      <div class="music-panel cake-music-panel">
+        <button id="audioToggle2" class="audio-control audio-button">Play Romantic Music ♪</button>
+      </div>
+      <div class="confetti-container" id="confetti"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
